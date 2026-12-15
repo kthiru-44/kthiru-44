@@ -89,13 +89,6 @@ thiru@kthiru-44:~$ cat stack.txt
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,c,cpp,docker,linux,git,latex,jupyter&theme=dark&perline=11" alt="stack" />
 
-</div>
-
-| | |
-| :-- | :-- |
-| **ML** | PyTorch, TensorFlow, scikit-learn, autoencoders, PCA, Gaussian copulas, SHAP |
-| **Quantum** | Qiskit, PennyLane, Cirq, QAOA, VQC, VQE, quantum kernels |
-| **Math** | linear algebra, convex optimization, probability, hypothesis testing |
 
 <br/>
 
