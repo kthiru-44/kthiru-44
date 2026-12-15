@@ -92,11 +92,14 @@ thiru@kthiru-44:~$ cat stack.txt
 
 <br/>
 
+
+
 ```console
 thiru@kthiru-44:~$ git log --oneline experience
 ```
 
 ```text
+
 a1  Oct 2026 - now   PESU-RF            Research Intern, Quantum & Applied ML
 b2  Aug 2025 - now   |Q⟩Forest          Technical Head, mentoring 20+ peers
 c3  Jun - Oct 2026   IEEE SA EPSS       Research Intern, ISO 14021 verification framework
