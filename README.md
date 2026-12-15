@@ -22,10 +22,10 @@ thiru@kthiru-44:~$ cat about.md
 
 I'm a B.Tech CSE student at **PES University** working where **machine learning meets quantum computing**. I build and benchmark hybrid quantum-classical models (quantum kernels, variational circuits, QAOA pipelines) and always compare them against classical baselines such as PCA, autoencoders and SVMs.
 
-- 🔬 Research Intern at **PESU-RF**: quantum and applied ML on clinical ageing data
-- 🧠 Technical Head of **|Q⟩Forest**, PES University's quantum computing club
-- ⚛️ **IBM Qiskit Advocate** and QGSS mentor
-- 🏅 MRD Merit Scholar
+-  Research Intern at **PESU-RF**: quantum and applied ML on clinical ageing data
+-  Technical Head of **|Q⟩Forest**, PES University's quantum computing club
+-  **IBM Qiskit Advocate** and QGSS mentor
+-  MRD Merit Scholar
 
 <br/>
 
