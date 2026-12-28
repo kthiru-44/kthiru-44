@@ -31,8 +31,8 @@
 \addtolength{\oddsidemargin}{-0.55in}
 \addtolength{\evensidemargin}{-0.55in}
 \addtolength{\textwidth}{1.1in}
-\addtolength{\topmargin}{-.6in}
-\addtolength{\textheight}{1.2in}
+\addtolength{\topmargin}{-.64in}
+\addtolength{\textheight}{1.28in}
 
 \urlstyle{same}
 
@@ -151,8 +151,13 @@
     \resumeProjectHeading
       {\textbf{Qure: Quantum Kernel Genomic Classifier} $|$ \emph{Qiskit, PennyLane, Python, Scikit-learn}}{SIH Research Track}
       \resumeItemListStart
-        \resumeItem{Constructed a 16-qubit Quantum Support Vector Classifier (QSVC) utilizing a 2nd-order entangling \textbf{ZZFeatureMap} with phase gates and entangling $\mathrm{CNOT} \to P(2(\pi-x_i)(\pi-x_j)) \to \mathrm{CNOT}$ blocks to encode epistatic gene interactions into Hilbert space.}
-        \resumeItem{Reduced 7,129 microarray gene expressions to a 16-gene biomarker panel using cross-validated mutual information selection; evaluated Fidelity Quantum Kernel estimation on IBM Quantum Aer statevector simulators under parameterized noise models.}
+        \resumeItem{Constructed a 16-qubit Quantum Support Vector Classifier (QSVC) using a 2nd-order entangling \textbf{ZZFeatureMap} ($\mathrm{CNOT} \to P(2(\pi-x_i)(\pi-x_j)) \to \mathrm{CNOT}$) on 16 MI-selected genes (from 7,129) with noisy Aer fidelity-kernel evaluation.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{INEVITABILITY: Causal Security Verification} $|$ \emph{Python, Z3 SMT, FastAPI} $|$ \href{https://github.com/kthiru-44/inevitability}{\underline{GitHub}}}{Hackathon Project}
+      \resumeItemListStart
+        \resumeItem{Built a formal-verification engine using \textbf{Z3 SMT} over \textbf{Structural Causal Models} to prove breach inevitability, extract minimal causal sets, and run counterfactual analysis (security-theater detection) across 6 reconstructed real-world breaches.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
